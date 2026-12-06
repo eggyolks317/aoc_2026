@@ -1,0 +1,1 @@
+from .day4 import result
