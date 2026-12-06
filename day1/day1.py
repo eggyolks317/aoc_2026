@@ -1,4 +1,4 @@
-input_txt = 'day1/day1.txt'
+input_txt = 'day1/input.txt'
 dict = {}
 with open(input_txt) as f:
     for line in f:

@@ -60,7 +60,7 @@ def p1_wrapper(input_mtx):
 def p2_wrapper(input_mtx):
     return p2_squares(get_coordinates(input_mtx))
 
-input_txt = 'day3/day3.txt'
+input_txt = 'day3/input.txt'
 p1_result = 0
 p2_result = 0
 with open(input_txt) as f:

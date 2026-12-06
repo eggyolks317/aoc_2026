@@ -16,7 +16,7 @@ def regenerate_inst(old):
     v = len(old) - r - o - g - b - y
     return r * 'r' + v * 'v' + b * 'b' + g * 'g' + y * 'y' + o * 'o'
 
-input_txt = 'day2/day2.txt'
+input_txt = 'day2/input.txt'
 p1_result = 0
 p2_result = 0
 with open(input_txt) as f:
