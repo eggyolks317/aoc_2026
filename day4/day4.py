@@ -71,13 +71,14 @@ def fill(substr, fullstr):
 input_txt = 'day4/input.txt'
 p1_result = 0
 p2_result = 0
+p2_str = ''
 with open(input_txt) as f:
     matrix = []
     for line in f:
         input_str = line.strip()
         p1_result += (get_instr(input_str))
-
-
+        p2_str += input_str
+    p2_result = get_instr(p2_str)
 def result():
     print(f'puzzle one: {p1_result}')
     print(f'puzzle two: {p2_result}')
